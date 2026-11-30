@@ -97,7 +97,7 @@ export default function Hero() {
                 src={profileImage}
                 alt="Alexandria Kharatyan"
                 fill
-                className="object-cover"
+                className="object-cover object-top"
                 priority
                 sizes="(max-width: 640px) 256px, (max-width: 1024px) 288px, 320px"
               />
